@@ -4,6 +4,8 @@ Use [URLMatcher](https://urlmatcher.com/) to audit your site, find broken links 
 
 ## Claude
 
+[URLMatcher for Claude and Claude Code](https://urlmatcher.com/features/claude)
+
 **Claude on the web or desktop.** Open **Settings → Connectors → Add custom connector**, name it **URLMatcher**, and paste the following server URL. Select **Connect** and sign in to URLMatcher.
 
 ```text
@@ -25,11 +27,13 @@ For directory review, use **URLMatcher** as the connector name, the server URL a
 
 ## Microsoft Copilot
 
+[URLMatcher for Microsoft Copilot](https://urlmatcher.com/features/microsoft-copilot)
+
 Use the [Copilot Studio connector and Microsoft 365 packaging guide](microsoft/README.md) to add URLMatcher to a test agent or package it with your tenant's OAuth registration.
 
 ## ChatGPT
 
-[Open URLMatcher in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad93868a6088191aa778f2ae9d099ef), connect the URLMatcher account that owns your projects and select a site. See [URLMatcher for ChatGPT](https://urlmatcher.com/features/ai-integrations) for examples covering crawl issues, internal links, redirects, migrations and Search Console.
+[Open URLMatcher in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad93868a6088191aa778f2ae9d099ef), connect the URLMatcher account that owns your projects and select a site. See [URLMatcher for ChatGPT](https://urlmatcher.com/features/chatgpt) for examples covering crawl issues, internal links, redirects, migrations and Search Console.
 
 ## Try it
 
