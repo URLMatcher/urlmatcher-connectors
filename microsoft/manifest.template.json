@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
   "manifestVersion": "1.30",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "id": "a8af2c75-9da2-48ff-922d-7c1efa419152",
   "developer": {
     "name": "URLMatcher",
@@ -11,11 +11,11 @@
   },
   "name": {
     "short": "URLMatcher",
-    "full": "URLMatcher for SEO migrations"
+    "full": "URLMatcher for technical SEO and search performance"
   },
   "description": {
-    "short": "Review website migrations and crawl issues with URLMatcher.",
-    "full": "Use saved URLMatcher crawl and migration data to identify issues, inspect affected URLs and review technical findings with your signed-in account."
+    "short": "Audit a site, improve internal links and track search performance.",
+    "full": "Inspect crawl findings, including thin pages and missing titles, find relevant internal links and replacements for broken URLs, and compare clicks, impressions and average positions from Google Search Console. Review redirect mappings and technical findings during a migration."
   },
   "icons": {
     "color": "color.png",
@@ -26,7 +26,7 @@
     {
       "id": "urlmatcher",
       "displayName": "URLMatcher",
-      "description": "Look up your projects, crawl issues, affected URLs and migration findings.",
+      "description": "Inspect projects and crawl findings, find link and redirect opportunities, compare query performance and review migration findings.",
       "toolSource": {
         "remoteMcpServer": {
           "mcpServerUrl": "https://api.urlmatcher.com/functions/v1/mcp",

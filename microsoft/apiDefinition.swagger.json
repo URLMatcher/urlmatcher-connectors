@@ -2,8 +2,8 @@
   "swagger": "2.0",
   "info": {
     "title": "URLMatcher",
-    "version": "1.0.0",
-    "description": "Connect Copilot Studio to URLMatcher to investigate website migrations, crawl issues and redirect mappings.",
+    "version": "1.1.0",
+    "description": "Connect Copilot Studio to URLMatcher to audit crawl issues, find internal link and redirect opportunities, analyze Search Console rankings and review migrations.",
     "contact": {
       "name": "URLMatcher",
       "url": "https://urlmatcher.com/contact",

@@ -1,13 +1,13 @@
 # URLMatcher for Microsoft Copilot
 
-Use Copilot to find affected URLs, inspect saved crawls and review migration blockers with before-and-after evidence. Each person signs in to their own URLMatcher account. A completed crawl or migration check supplies the evidence.
+Review titles, headings and thin-page findings in a crawl. Find relevant links to underlinked pages, review 404s and investigate clicks and average keyword positions in Google Search Console. For a migration, compare the affected URLs and before-and-after evidence. Each person signs in to their own URLMatcher account. Crawl questions use a completed crawl. Search performance requires a connected Search Console property. Migration questions use a saved migration check.
 
 ## Connect a Copilot Studio agent
 
 1. In the agent, open **Tools → Add a tool → New tool → Model Context Protocol**.
-2. Set the name to **URLMatcher** and the URL to `https://api.urlmatcher.com/functions/v1/mcp`. Use the description “Investigate crawl issues, affected URLs and migration findings in the user's URLMatcher projects.”
+2. Set the name to **URLMatcher** and the URL to `https://api.urlmatcher.com/functions/v1/mcp`. Use the description “Audit technical issues, find link and redirect opportunities, analyze Google Search Console performance and review migrations in the user's projects.”
 3. Select **OAuth 2.0 → Dynamic discovery**. Create a connection with **end-user credentials** and complete URLMatcher consent. Verify the signed-in account in the test pane. The remote server advertises its tools at runtime, including operations that can start work or change saved decisions.
-4. Ask “Which projects do I own?” and then “Show technical blockers from my latest migration check.” Check the project and run dates against the URLMatcher app. If the Microsoft host omits the required PKCE challenge, use the Microsoft 365 route below with PKCE enabled.
+4. Ask “Which projects do I own?” and then “Which pages returned a 404 in my latest completed crawl?” Check the project and run dates against the URLMatcher app. If the Microsoft host omits the required PKCE challenge, use the Microsoft 365 route below with PKCE enabled.
 
 For environments using Power Apps custom connectors, import [apiDefinition.swagger.json](apiDefinition.swagger.json). It declares the Streamable HTTP operation and the provider's OAuth endpoints. Configure the OAuth client for the exact callback shown by your environment. The imported definition alone does not provision an OAuth client.
 
@@ -21,7 +21,7 @@ Register a confidential URLMatcher OAuth client with the redirect URI shown by T
 python3 scripts/package_microsoft.py --oauth-registration-id YOUR_REGISTRATION_ID
 ```
 
-Upload `dist/urlmatcher-microsoft.zip` using your organization's supported app upload process. The package uses the assigned OAuth registration and lists eight discovery and reporting tools in [mcptools.json](mcptools.json). Each tool sends its request to the same URLMatcher endpoint. Account permissions continue to apply on the server.
+Upload `dist/urlmatcher-microsoft.zip` using your organization's supported app upload process. The package uses the assigned OAuth registration and lists the selected crawl, linking, redirect, search performance and migration tools in [mcptools.json](mcptools.json). Each tool sends its request to the same URLMatcher endpoint. Account permissions continue to apply on the server.
 
 [Microsoft OAuth registration](https://learn.microsoft.com/microsoft-365/copilot/connectors/set-up-custom-federated-connectors) · [Remote MCP package specification](https://learn.microsoft.com/en-us/plugins/configure-plugin-mcp-servers)
 
@@ -31,6 +31,6 @@ Microsoft reviews public submissions through its verified publisher program. To 
 
 The current certification preview documents a PKCE limitation. URLMatcher requires PKCE. Confirm a supported certification flow with Microsoft before submitting. A successful tenant installation and a public listing are separate milestones.
 
-Before distribution, test sign-in, token refresh, one owned project, and denial for a project owned by a second test account. Inspect an existing crawl and a saved migration check in the target agent.
+Before distribution, test sign-in, token refresh, one owned project, and denial for a project owned by a second test account. Test a completed crawl, an internal link analysis, a Search Console comparison and a saved migration check in the target agent. New analyses may consume credits.
 
 [Microsoft certification requirements](https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-certification) · [URLMatcher support](https://urlmatcher.com/contact)
