@@ -1,0 +1,18 @@
+{
+  "name": "urlmatcher",
+  "version": "1.0.0",
+  "description": "Investigate SEO migrations, crawl findings and redirect candidates with URLMatcher.",
+  "author": {
+    "name": "URLMatcher",
+    "url": "https://urlmatcher.com"
+  },
+  "homepage": "https://urlmatcher.com",
+  "privacyPolicyUrl": "https://urlmatcher.com/privacy",
+  "keywords": [
+    "seo",
+    "migration",
+    "redirects",
+    "crawl",
+    "mcp"
+  ]
+}
