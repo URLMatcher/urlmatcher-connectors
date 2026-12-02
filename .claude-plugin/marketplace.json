@@ -1,7 +1,7 @@
 {
   "name": "urlmatcher-connectors",
   "metadata": {
-    "description": "Tools for investigating SEO migrations with URLMatcher."
+    "description": "Technical SEO, site audits and search performance with URLMatcher."
   },
   "owner": {
     "name": "URLMatcher",
@@ -11,7 +11,7 @@
     {
       "name": "urlmatcher",
       "source": "./plugins/urlmatcher",
-      "description": "Inspect SEO migrations, crawl findings and redirect mappings using your URLMatcher account."
+      "description": "Audit crawl issues, improve internal links, investigate rankings and validate redirects with your URLMatcher account."
     }
   ]
 }
