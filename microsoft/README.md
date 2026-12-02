@@ -1,5 +1,7 @@
 # URLMatcher for Microsoft Copilot
 
+[Open the dedicated URLMatcher for Microsoft Copilot repository for the current package and setup guide.](https://github.com/URLMatcher/urlmatcher-copilot)
+
 Review titles, headings and thin-page findings in a crawl. Find relevant links to underlinked pages, review 404s and investigate clicks and average keyword positions in Google Search Console. For a migration, compare the affected URLs and before-and-after evidence. Each person signs in to their own URLMatcher account. Crawl questions use a completed crawl. Search performance requires a connected Search Console property. Migration questions use a saved migration check.
 
 ## Connect a Copilot Studio agent
